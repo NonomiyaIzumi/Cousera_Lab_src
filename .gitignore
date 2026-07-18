@@ -1,0 +1,18 @@
+# Large pretrained model weights (re-downloadable, not lab source)
+MOOC4/W2A1/resnet50.h5
+MOOC4/W2A1/models/
+MOOC4/W3A1/model_data/
+MOOC4/W4A1/keras-facenet-h5/
+MOOC4/W4A1/keras-facenet_tf23/
+MOOC4/W4A2/pretrained-model/
+
+# Large datasets / embeddings
+MOOC5/W2A1/data/glove.6B.50d.txt
+MOOC5/W2A2/data/glove.6B.50d.txt
+MOOC5/W3A2/XY_dev/X_dev.npy
+MOOC5/W3A2/XY_train/X.npy
+
+# Large sample media (not needed to run the notebooks)
+MOOC4/W3A1/nb_images/pred_video.mp4
+MOOC4/W3A1/nb_images/road_video.mp4
+MOOC5/W1A3/data/training_example.wav
